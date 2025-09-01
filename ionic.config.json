@@ -1,0 +1,7 @@
+{
+  "name": "pitlane",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "react"
+}
